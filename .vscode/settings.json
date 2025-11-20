@@ -1,0 +1,15 @@
+{
+    // This includes the JavaFX JAR files for the Java Compiler (to resolve 'import javafx')
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar", 
+        "/Users/ryanmurage/Downloads/javafx-sdk-21.0.8/lib/*.jar"
+    ],
+    
+    // This provides the necessary arguments to the Java Virtual Machine (JVM) at runtime
+    "java.vm.options": [
+        "--module-path",
+        "/Users/ryanmurage/Downloads/javafx-sdk-21.0.8/lib",
+        "--add-modules",
+        "javafx.controls,javafx.fxml"
+    ]
+}
